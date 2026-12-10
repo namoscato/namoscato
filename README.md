@@ -3,7 +3,7 @@
 #### CURRENTLY —
 
 * ✏️ writing [“The Final Project”](https://www.amoscato.com/journal/final-project/)
-* 🎧 listening to [mr. elephant](https://www.last.fm/music/mr.+elephant/_/Brown+Bear,+Brown+Bear,+What+Do+You+See%3F)
+* 🎧 listening to [Rainbow Songs](https://www.last.fm/music/Rainbow+Songs/_/All+The+Babies+Like+Bananas)
 * 📘 reading [“Upstream: The Quest to Solve Problems Before They Happen”](https://www.goodreads.com/book/show/48549702-upstream)
 * 🍿 watching [“Won’t You Be My Neighbor? | Lady Gaga Original”](https://youtu.be/e3o5FIXoK84)
 * 🍺 drinking [Baked Pumpkin Ale](https://untappd.com/user/namoscato/checkin/1605162354)
